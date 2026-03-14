@@ -36,5 +36,4 @@ Thumbs.db
 coverage/
 
 # Lock files (optional)
-package-lock.json
 yarn.lock
